@@ -27,7 +27,7 @@ body{background:var(--bg);color:var(--ink);font:0.9375rem/1.5 Montserrat,system-
 button,select,input,textarea{font:inherit;color:inherit}
 a{color:inherit;text-decoration:none}
 svg{display:block}
-.app{display:grid;grid-template-columns:272px minmax(0,1fr);grid-template-rows:68px minmax(0,1fr);height:100%}
+.app{--sbw:236px;display:grid;grid-template-columns:var(--sbw) minmax(0,1fr);grid-template-rows:68px minmax(0,1fr);height:100%}
 .top{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:0 20px;background:var(--surface);border-bottom:1px solid var(--line);z-index:30}
 .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.5625rem;letter-spacing:-.03em}
 .logo svg{width:32px;height:32px;stroke-width:2.2}
@@ -45,7 +45,7 @@ svg{display:block}
 .mswb:hover{background:#fbf1f0}
 .mswb span{white-space:nowrap}
 .logo img{display:block;height:34px;width:auto}
-.logo .lg-full{height:42px}
+.logo .lg-full{height:34px}
 .logo .lg-mark{display:none}
 .mswb svg{width:14px;height:14px;flex:none;transition:transform .2s}
 .msw.show .mswb svg{transform:rotate(180deg)}
@@ -122,14 +122,14 @@ svg{display:block}
 .avatar{width:38px;height:38px;border-radius:50%;background:var(--violet);color:#fff;display:grid;place-items:center;font-weight:700}
 .user svg{width:18px;height:18px}
 .burger{display:none}
-.side{background:var(--surface);border-right:1px solid var(--line);overflow-y:auto;padding:16px 14px 90px}
-.nav a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;font-weight:500;color:#2b2b30}
+.side{background:var(--surface);border-right:1px solid var(--line);overflow-y:auto;padding:14px 12px 90px}
+.nav a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:9px;font-weight:500;font-size:.8438rem;color:#2b2b30}
 .nav a:hover{background:#f4f4f6}
 .nav a.on{background:var(--red-soft);color:var(--red);font-weight:600}
-.nav svg{width:20px;height:20px;flex:none}
+.nav svg{width:18px;height:18px;flex:none}
 .grp{background:#f4f4f6;border-radius:12px;padding:2px 0 6px;margin:2px 0}
 .grp>a.on{background:none}
-.sub a{padding:6px 12px 6px 44px;font-size:0.875rem;color:var(--muted);font-weight:500}
+.sub a{padding:5px 10px 5px 38px;font-size:0.7812rem;color:var(--muted);font-weight:500}
 .sub a.on{background:none;color:var(--red);font-weight:600}
 .label{font-size:0.6875rem;font-weight:700;letter-spacing:.1em;color:#9a9aa2;text-transform:uppercase;margin:18px 12px 8px}
 .switchlbl{font-size:0.75rem;font-weight:600;color:var(--muted);margin:14px 4px 6px}
@@ -142,8 +142,8 @@ svg{display:block}
 .ic.prep{background:var(--red-soft);color:var(--red)}
 .ic.tutor{background:var(--violet-soft);color:var(--violet)}
 .hr{height:1px;background:var(--line);margin:14px 4px}
-.nav .si{width:32px;height:32px;border-radius:9px}
-.gh{display:flex;align-items:center;gap:10px;font-weight:700;font-size:0.8125rem;margin:18px 8px 6px}
+.nav .si{width:26px;height:26px;border-radius:8px}
+.gh{display:flex;align-items:center;gap:10px;font-weight:700;font-size:0.75rem;margin:18px 8px 6px}
 .gh .ic{width:26px;height:26px}
 main{overflow-y:auto;position:relative}
 .page{max-width:77.5rem;margin:0 auto;padding:32px clamp(16px,4vw,48px) 110px}
@@ -430,7 +430,7 @@ body.cs-illus .pane .illus{height:clamp(140px,20vh,190px)}
 @media (prefers-reduced-motion:reduce){body.cs-illus .illus{transition:none}}
 
 /* Module name beside the logo (text only) + header module menu */
-.mlabel{display:flex;align-items:center;align-self:center;border-left:1px solid var(--line);padding:4px 0 4px 12px;margin-left:2px;color:var(--red);font-size:.6875rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.25;white-space:nowrap}
+.mlabel{display:flex;align-items:center;align-self:center;border-left:1px solid var(--line);padding:3px 0 3px 10px;margin-left:0;color:var(--red);font-size:.5938rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;line-height:1.25;white-space:nowrap}
 body.themed[data-mod=tutor] .mlabel{color:#5f3bc4}
 .hmw{position:relative;display:flex;align-items:center;height:100%}
 .jump{display:flex;align-items:center;gap:10px;margin-left:16px;padding:5px 8px 5px 5px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:.8125rem;font-weight:500;color:var(--muted);white-space:nowrap;transition:border-color .2s,box-shadow .2s,color .2s}
@@ -443,7 +443,50 @@ body.themed[data-mod=tutor] .mlabel{color:#5f3bc4}
 .jump:hover .ja{transform:translateX(2px);background:#e9e9ee}
 .jump .js{display:none;font-weight:700;color:var(--ink)}
 .msw.coaching .jump{box-shadow:0 0 0 4px rgba(225,53,43,.14);border-color:#f3c4bf}
-.hmw .coach{left:12px}
+.msw2{margin-left:20px}
+.v3c{grid-template-columns:1fr 1fr 1fr}
+@media (min-width:901px){.msw2.sidemode{display:none}}
+.rail{display:none}
+.sbrand{display:none}
+@media (min-width:901px){
+.app.railm{grid-template-columns:76px var(--sbw) minmax(0,1fr)}
+.app.railm .rail{display:flex;flex-direction:column;align-items:center;gap:12px;grid-column:1;grid-row:1/-1;position:relative;z-index:40;background:#fbfaf9;border-right:1px solid var(--line);padding:12px 0}
+body.themed[data-mod=prep] .app.railm .rail{background:#f9ebe8;border-color:#efd3ce}body.themed[data-mod=tutor] .app.railm .rail{background:#f0ecfa;border-color:#ddd4f2}
+.app.railm .side{grid-column:2;grid-row:1/-1;padding-top:0}
+.app.railm .top{grid-column:3;grid-row:1}
+.app.railm main{grid-column:3;grid-row:2}
+.app.railm .top>.logo,.app.railm #msw{display:none}
+.app.railm .sbrand{display:flex;align-items:center;gap:12px;height:68px;margin:0 0 6px;padding:0 8px}
+.app.railm .sbrand .logo img{height:32px;width:auto}
+}
+.rhome{position:relative;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;transition:background .25s}
+.rhome:hover{background:rgba(0,0,0,.04)}
+.rsep{width:22px;height:1px;background:var(--line);margin:4px 0 8px}
+.ri{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;width:64px;padding:4px 0 6px;color:#8a8a93;font-size:.6562rem;font-weight:500;letter-spacing:.01em;transition:color .25s}
+.ri:hover{color:var(--ink)}
+.rt{position:relative;display:grid;place-items:center;width:46px;height:46px;border-radius:15px;border:1px solid transparent;color:#9a9aa3;transition:background .3s,border-color .3s,color .3s,box-shadow .3s,transform .3s cubic-bezier(.2,.8,.2,1)}
+.rt svg{width:20px;height:20px;stroke-width:1.8}
+.ri:hover .rt{background:#fff;border-color:var(--line);color:var(--ink);box-shadow:0 6px 14px -10px rgba(30,20,40,.35)}
+.ri:active .rt{transform:scale(.96)}
+.ri.on{color:var(--ink);font-weight:600}
+.ri.on .rt{color:#b4233a;border-color:#e8c7c0;background:linear-gradient(150deg,#fbe9e5 0%,#f0d2cd 55%,#e9c1ba 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 10px 22px -14px rgba(192,31,51,.55)}
+.ri.tutor.on .rt{color:#5f3bc4;border-color:#d6cbf0;background:linear-gradient(150deg,#f1ecfc 0%,#ddd4f2 55%,#cfc2ee 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 10px 22px -14px rgba(95,59,196,.55)}
+.ri.on::before{content:"";position:absolute;left:-6px;top:17px;width:3px;height:20px;border-radius:0 3px 3px 0;background:#c01f33}
+.ri.tutor.on::before{background:#5f3bc4}
+.rl{line-height:1.2;text-align:center}
+[data-tip]::after{content:attr(data-tip);position:absolute;left:calc(100% + 10px);top:50%;transform:translate(-4px,-50%);white-space:nowrap;background:#1d1d1f;color:#fff;font-size:.75rem;font-weight:500;letter-spacing:0;padding:6px 10px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:5}
+.ri[data-tip]::after{top:23px}
+[data-tip]:hover::after{opacity:1;transform:translate(0,-50%)}
+.rail.coaching [data-tip]::after{display:none}
+.rail.coaching .ri:not(.on) .rt{background:#fff;border-color:#f0c9c3;box-shadow:0 0 0 4px rgba(225,53,43,.1)}
+.rail .coach{position:absolute;top:92px;left:calc(100% + 12px)}
+.rail .coach::before{top:26px;left:-6px}
+.top{position:relative}
+@media (min-width:901px){.app:not(.nosb) .msw2{position:absolute;top:0;bottom:0;left:calc(var(--sbw) + 20px);margin:0}}
+.msw2 .jump,.msw2 .seg{margin-left:0}
+.hmw .coach{left:0}
+@media (max-width:600px){.msw2{margin-left:10px}}
+@media (max-width:480px){.hmw .coach{left:12px;right:12px}.hmw .coach::before{left:110px}}
 @media (max-width:760px){.jump .jl{display:none}.jump .js{display:inline}.jump{margin-left:8px;gap:7px}}
 @media (max-width:480px){.jump .ja{display:none}.jump{padding-right:12px}}
 @media (max-width:600px){.mlabel{display:none}}
@@ -454,7 +497,7 @@ body.themed[data-mod=tutor] .mlabel{color:#5f3bc4}
   <header class="top">
     <button class="iconbtn burger" id="burger" aria-label="Open menu"></button>
     <a class="logo" href="#home" aria-label="turito home"><img class="lg-full" src="public/turito-logo-black.svg" alt="turito schools" width="109" height="42"><img class="lg-mark" src="public/turito-mark.svg" alt="turito" width="34" height="32"></a>
-    <div class="msw" id="msw"></div>
+    <div class="msw" id="msw"></div><div class="msw msw2" id="msw2"></div>
     <span class="spacer"></span>
     <button class="srch" id="srch" hidden aria-label="Search (Command K)"><i id="srchic"></i><span>Search</span><kbd>⌘K</kbd></button>
     <div class="hright">
@@ -465,6 +508,7 @@ body.themed[data-mod=tutor] .mlabel{color:#5f3bc4}
      <button class="avatar2" id="avatar2" aria-label="Profile" data-toast="Profile menu (shared across both modules)"></button>
     </div>
   </header>
+  <nav class="rail" id="rail" aria-label="Modules"></nav>
   <aside class="side" id="side"></aside>
   <div class="scrim" id="scrim"></div>
   <main id="main"><div class="page">Loading prototype…</div></main>
@@ -494,6 +538,7 @@ leaf:'<path d="M12 21v-8"/><path d="M12 13c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M
 gauge:'<path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/>',
 globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>',
 arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
 swap:'<path d="M7 4 3 8l4 4"/><path d="M3 8h14"/><path d="m17 20 4-4-4-4"/><path d="M21 16H7"/>',
 search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/>',
 left:'<path d="M19 12H5M11 6l-6 6 6 6"/>',
@@ -651,7 +696,11 @@ const tutorMenu=p=>`
  <div class="label">My subjects</div>
  ${subjects.map(s=>`<a href="#tutor-subject-${s.id}" class="${p==='#tutor-subject-'+s.id?'on':''}">${si(s)}${esc(s.name)}</a>`).join('')}`;
 
-function sidebar(mod,p){return `<nav class="nav">${mod==='prep'?prepMenu(p):tutorMenu(p)}</nav>`}
+function railNav(mod,coach){
+ const L={prep:'Test Prep',tutor:'AI Tutor'};
+ return `<a class="rhome" href="#home" aria-label="All modules" data-tip="All modules"><img src="public/turito-mark.svg" alt="" width="30" height="28"></a><span class="rsep" aria-hidden="true"></span>${['prep','tutor'].map(k=>`<a class="ri ${k}${k===mod?' on':''}" href="${esc(last[k])}"${k===mod?' aria-current="page"':''} aria-label="${k==='prep'?'Test Prep and College Readiness':'Virtual AI Tutor'}" data-tip="${MODS[k][0]}"><span class="rt">${ic(MODS[k][1])}</span><span class="rl">${L[k]}</span></a>`).join('')}${coach}`;
+}
+function sidebar(mod,p){return `${VAR.sw==='side'&&mod!=='home'?`<div class="sbrand"><a class="logo" href="#home" aria-label="turito home"><img src="public/turito-logo-black.svg" alt="turito schools" width="88" height="34"></a><span class="mlabel">${MODS[mod][3]}</span></div>`:''}<nav class="nav">${mod==='prep'?prepMenu(p):tutorMenu(p)}</nav>`}
 const MODS={prep:['Test Prep &amp; College Readiness','target','IIT-JEE, ACT, SAT and college planning','Test Prep &amp;<br>College Readiness'],tutor:['Virtual AI Tutor','spark','Ask anything, learn by subject','Virtual AI<br>Tutor']};
 function switcher(mod){
  if(mod==='home')return '';
@@ -670,7 +719,7 @@ const CSTY=[['classic','Classic'],['glow','Soft gradient'],['mesh','Mesh'],['ban
 const CS=()=>VAR.cs||PV().cs;
 let VAR={v:'v1',sw:'jump',cs:null};
 try{Object.assign(VAR,JSON.parse(localStorage.getItem('turito-var')||'{}'))}catch(e){}
-if(VAR.sw!=='toggle')VAR.sw='jump';
+if(!['toggle','side'].includes(VAR.sw))VAR.sw='jump';
 const saveVar=()=>{try{localStorage.setItem('turito-var',JSON.stringify(VAR))}catch(e){}};
 const PV=()=>PRESETS.find(x=>x.id===VAR.v)||PRESETS[0];
 function renderVers(){
@@ -681,8 +730,8 @@ function renderVers(){
  <p class="vsec">Card style</p>
  <div class="vcs">${CSTY.map(([k,n])=>`<button data-cs="${k}" class="${CS()===k?'on':''}"><i class="sw sw-${k}"></i>${n}</button>`).join('')}</div>
  <p class="vsec">Module menu style</p>
- <div class="vseg"><button data-sw="jump" class="${VAR.sw!=='toggle'?'on':''}">Switch button</button><button data-sw="toggle" class="${VAR.sw==='toggle'?'on':''}">Toggle</button></div>
- <p class="vnote">Each version starts with its own card style. Every version keeps the module switch in the header on every page.</p>`;
+ <div class="vseg v3c">${[['jump','Switch button'],['toggle','Toggle'],['side','Side rail']].map(([k,n])=>`<button data-sw="${k}" class="${VAR.sw===k?'on':''}">${n}</button>`).join('')}</div>
+ <p class="vnote">Each version starts with its own card style. Every version keeps the module switch visible on every page. With “Side rail”, phones keep a small switch in the header.</p>`;
 }
 function jumpBtn(mod){
  if(mod==='home')return '';
@@ -777,7 +826,7 @@ let openAcc=null;
 let prevMod='home';
 const coachKey=()=>'turito-coach-'+(typeof VAR==='object'?VAR.v+'-'+VAR.sw:'v1-label');
 const coachSeen=()=>{try{return sessionStorage.getItem(coachKey())==='1'}catch(e){return false}};
-const closeCoach=()=>{try{sessionStorage.setItem(coachKey(),'1')}catch(e){}const c=$('.coach');if(c)c.remove();$('#msw').classList.remove('coaching')};
+const closeCoach=()=>{try{sessionStorage.setItem(coachKey(),'1')}catch(e){}const c=$('.coach');if(c)c.remove();$('#msw2').classList.remove('coaching');$('#rail').classList.remove('coaching')};
 const main=$('#main'),app=$('#app');
 function render(){
  const h=location.hash||'#home';const p=h;const s=('#-'+p.slice(1)).split('-');
@@ -797,11 +846,17 @@ function render(){
  $('#srch').hidden=PV().id!=='v3';
  renderVers();
  openAcc=mod==='home'?null:mod;
- $('#side').innerHTML=sidebar(mod,p);
  const showCoach=mod!=='home'&&prevMod==='home'&&!coachSeen();
- const coachHtml=showCoach?`<div class="coach" role="dialog" aria-label="Tip"><b>Switch modules from here</b><p>Use this ${VAR.sw==='toggle'?'toggle':'button'} any time to move between Test Prep &amp; College Readiness and Virtual AI Tutor. The name beside the logo shows where you are.</p><div class="crow2"><button class="cbtn" data-coach>Got it</button></div></div>`:'';
- $('#msw').innerHTML=mod==='home'?'':`<span class="mlabel">${MODS[mod][3]}</span><div class="hmw">${VAR.sw==='toggle'?segToggle(mod):jumpBtn(mod)}${coachHtml}</div>`;
- $('#msw').classList.toggle('coaching',showCoach);
+ const phone=matchMedia('(max-width:900px)').matches,inSide=VAR.sw==='side'&&!phone;
+ const coachHtml=showCoach?`<div class="coach" role="dialog" aria-label="Tip"><b>Switch modules from here</b><p>${VAR.sw==='side'&&!phone?'Use this rail':'Use this '+(VAR.sw==='toggle'?'toggle':'button')} any time to move between Test Prep &amp; College Readiness and Virtual AI Tutor. The name ${inSide?'at the top of the menu':'beside the logo'} shows where you are.</p><div class="crow2"><button class="cbtn" data-coach>Got it</button></div></div>`:'';
+ $('#msw').innerHTML=mod==='home'?'':`<span class="mlabel">${MODS[mod][3]}</span>`;
+ $('#side').innerHTML=sidebar(mod,p);
+ $('#rail').innerHTML=mod!=='home'&&VAR.sw==='side'?railNav(mod,inSide?coachHtml:''):'';
+ app.classList.toggle('railm',VAR.sw==='side'&&mod!=='home');
+ $('#msw2').innerHTML=mod==='home'?'':`<div class="hmw">${VAR.sw==='toggle'?segToggle(mod):jumpBtn(mod)}${inSide?'':coachHtml}</div>`;
+ $('#msw2').classList.toggle('coaching',showCoach&&!inSide);
+ $('#msw2').classList.toggle('sidemode',VAR.sw==='side');
+ $('#rail').classList.toggle('coaching',showCoach&&inSide);
  prevMod=mod;
  app.classList.toggle('nosb',mod==='home');
  app.classList.remove('open');
@@ -821,7 +876,7 @@ document.addEventListener('click',e=>{
  if(e.target.id==='cmdk'){ckClose();return}
  const sg=e.target.closest('[data-sug]');if(sg){goRoute(sg.dataset.sug);return}
  if(e.target.closest('[data-coach]')){closeCoach();return}
- if(e.target.closest('.jump,.sg')&&$('.coach'))closeCoach();
+ if(e.target.closest('.jump,.sg,.ri')&&$('.coach'))closeCoach();
  const ac=e.target.closest('[data-acc]');if(ac){const k=ac.dataset.acc;openAcc=openAcc===k?null:k;for(const el of document.querySelectorAll('.acc')){const on=el.querySelector('[data-acc]').dataset.acc===openAcc;el.classList.toggle('open',on);el.querySelector('[data-acc]').setAttribute('aria-expanded',on)}return}
  const hd=e.target.closest('[data-hdd]');for(const el of document.querySelectorAll('.hdd.show,.msw.show'))if(!hd||el!==hd.parentElement)el.classList.remove('show');if(hd){hd.parentElement.classList.toggle('show');return}
  const lq=e.target.closest('[data-q]');if(lq){lessonQ=lq.dataset.q;save()}
