@@ -22,6 +22,6 @@ Every version keeps the module switch in the header on every page, returns you t
 
 ## Folders
 
-- `deploy/`: the files to host (Vercel root directory)
+- `deploy/`: the files to host. `vercel.json` points Vercel at this folder whether the project root is the repo or `deploy/`
 - `prototype/`: working copy; `baseline-v1.html` is a snapshot of Version 1 before the other versions were added
 - `public/`: Turito logo files
